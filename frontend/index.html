@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bug Tracker</title>
+</head>
+<body>
+  <h1>Bug Tracker</h1>
+
+  <h3>Create Bug</h3>
+  <input id="title" placeholder="title"/>
+  <input id="desc" placeholder="description"/>
+  <select id="severity">
+    <option>Low</option>
+    <option>Medium</option>
+    <option>High</option>
+  </select>
+  <button onclick="createBug()">Create</button>
+
+  <h3>Bugs</h3>
+  <button onclick="loadBugs()">Refresh</button>
+  <ul id="list"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>

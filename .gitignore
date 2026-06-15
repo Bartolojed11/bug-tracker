@@ -1,0 +1,35 @@
+# ==========================================
+# Frontend Ignored Files
+# ==========================================
+# Dependency directory
+frontend/node_modules/
+
+# Production build outputs
+frontend/dist/
+frontend/build/
+
+# Local environment files
+frontend/.env*.local
+
+
+# ==========================================
+# Backend Ignored Files
+# ==========================================
+# Python Virtual Environments (Catches .venv, venv, app/.venv, etc.)
+**/venv/
+**/.venv/
+env/
+.env/
+
+# Python Cache files
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest and testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment variables
+backend/.env
